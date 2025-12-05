@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #636365;
+}
+
+.wrapper {
+  width: 65vmin;
+  height: 70vmin;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  background: #817d7d;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.game-details {
+  color: #b4b2b6;
+  font-size: 1.2em;
+  font-weight: 500;
+  padding: 20px 27px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.play-board {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template: repeat(30, 1fr) / repeat(30, 1fr);
+  background: #1f1e1e;
+}
+
+.play-board .food {
+  background: #dc604a;
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+}
+.play-board .head {
+  background: rgb(32, 146, 184);
+  width: 20px;
+  height: 20px;
+  border-radius: 9px;
+}
+.play-board .food,
+.play-board .head,
+.play-board .body-segment {
+  width: 100%;
+  height: 100%;
+  border-radius: 2px;
+}
+
+.play-board .head {
+  background: #3b82f6;
+  position: relative;
+  border-radius: 4px;
+}
+
+.play-board .head::before,
+.play-board .head::after {
+  content: "";
+  position: absolute;
+  background: black;
+  width: 20%;
+  height: 20%;
+  border-radius: 50%;
+  top: 20%;
+}
+
+.play-board .head::before {
+  left: 20%;
+}
+
+.play-board .head::after {
+  right: 20%;
+}
+
+.play-board .body-segment {
+  background: #2563eb;
+  border-radius: 2px;
+}
